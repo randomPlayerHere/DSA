@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/randomPlayerHere/DSA/tree/master/1406-stone-game-iii) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/randomPlayerHere/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/randomPlayerHere/DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/randomPlayerHere/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2392-build-a-matrix-with-conditions](https://github.com/randomPlayerHere/DSA/tree/master/2392-build-a-matrix-with-conditions) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/randomPlayerHere/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Hash Table
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/randomPlayerHere/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/randomPlayerHere/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/randomPlayerHere/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/randomPlayerHere/DSA/tree/master/0538-convert-bst-to-greater-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/randomPlayerHere/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/randomPlayerHere/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/randomPlayerHere/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Data Stream
 |  |
 | ------- |
@@ -195,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/randomPlayerHere/DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
+## Two Pointers
+|  |
+| ------- |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/randomPlayerHere/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 <!---LeetCode Topics End-->

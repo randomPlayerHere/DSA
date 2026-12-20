@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/randomPlayerHere/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1110-delete-nodes-and-return-forest](https://github.com/randomPlayerHere/DSA/tree/master/1110-delete-nodes-and-return-forest) |
 | [1406-stone-game-iii](https://github.com/randomPlayerHere/DSA/tree/master/1406-stone-game-iii) |
+| [1480-running-sum-of-1d-array](https://github.com/randomPlayerHere/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/randomPlayerHere/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/randomPlayerHere/DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/randomPlayerHere/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -202,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/randomPlayerHere/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/randomPlayerHere/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
